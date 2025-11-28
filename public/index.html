@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo App</title>
+  <style>
+    /* --- General Page Styling --- */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    /* --- Input & Button --- */
+    .input-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input#todoInput {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input#todoInput:focus {
+      border-color: #4a90e2;
+    }
+
+    button#addBtn {
+      background: #4a90e2;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button#addBtn:hover {
+      background: #357ab8;
+    }
+
+    /* --- Todo List --- */
+    ul#todoList {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul#todoList li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 15px;
+      margin-bottom: 12px;
+      background: #ee74748d;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      transition: background 0.2s;
+    }
+
+    ul#todoList li.done {
+      text-decoration: line-through;
+      color: rgba(0, 0, 0, 0.218);
+      background-color: rgba(82, 246, 76, 0.605);
+     
+    }
+
+    ul#todoList li button {
+      border: none;
+      border-radius: 10px;
+      padding: 5px 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List 📝</h1>
+
+    <div class="input-group">
+      <input id="todoInput" type="text" placeholder="Enter a new task" />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <ul id="todoList"></ul>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
